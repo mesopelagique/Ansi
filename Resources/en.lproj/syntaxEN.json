@@ -1,0 +1,2081 @@
+{
+	"_method_": {},
+	"cs.ansi": {
+		"Tile": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"TextMetrics": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"LogFormatter": {
+			"new()": {
+				"Syntax": "**.new**( *theme* : cs.ansi.Theme; *caps* : cs.ansi.TerminalCapabilities )",
+				"Params": [
+					[
+						"theme",
+						"cs.ansi.Theme",
+						"->"
+					],
+					[
+						"caps",
+						"cs.ansi.TerminalCapabilities",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		},
+		"TerminalCapabilities": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"Theme": {
+			"new()": {
+				"Syntax": "**.new**( *name* : Text )",
+				"Params": [
+					[
+						"name",
+						"Text",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		},
+		"Formatter": {
+			"new()": {
+				"Syntax": "**.new**( *theme* : cs.ansi.Theme; *caps* : cs.ansi.TerminalCapabilities )",
+				"Params": [
+					[
+						"theme",
+						"cs.ansi.Theme",
+						"->"
+					],
+					[
+						"caps",
+						"cs.ansi.TerminalCapabilities",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		},
+		"StringBuilder": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"FrameBuffer": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"TerminalParser": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		}
+	},
+	"Tile": {
+		"setStyle()": {
+			"Syntax": "**.setStyle**( *styleName* : Text ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"styleName",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setLeaf()": {
+			"Syntax": "**.setLeaf**( *lines* : Collection ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"lines",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"add()": {
+			"Syntax": "**.add**( *child* : cs.ansi.Tile; *weight* : Real; *fixed* : Integer; *minSize* : Integer ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"child",
+					"cs.ansi.Tile",
+					"->"
+				],
+				[
+					"weight",
+					"Real",
+					"->"
+				],
+				[
+					"fixed",
+					"Integer",
+					"->"
+				],
+				[
+					"minSize",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setLog()": {
+			"Syntax": "**.setLog**( *lines* : Collection ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"lines",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setVSplit()": {
+			"Syntax": "**.setVSplit**() : cs.ansi.Tile",
+			"Params": [
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setSparkline()": {
+			"Syntax": "**.setSparkline**( *values* : Collection ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"values",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setTable()": {
+			"Syntax": "**.setTable**( *headers* : Collection; *rows* : Collection ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"headers",
+					"Collection",
+					"->"
+				],
+				[
+					"rows",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setBoxed()": {
+			"Syntax": "**.setBoxed**( *boxed* : Boolean ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"boxed",
+					"Boolean",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setHSplit()": {
+			"Syntax": "**.setHSplit**() : cs.ansi.Tile",
+			"Params": [
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"render()": {
+			"Syntax": "**.render**( *formatter* : cs.ansi.Formatter; *width* : Integer; *height* : Integer ) : Collection",
+			"Params": [
+				[
+					"formatter",
+					"cs.ansi.Formatter",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"height",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setTitle()": {
+			"Syntax": "**.setTitle**( *title* : Text ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"title",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setLayout()": {
+			"Syntax": "**.setLayout**( *weight* : Real; *fixed* : Integer; *minSize* : Integer ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"weight",
+					"Real",
+					"->"
+				],
+				[
+					"fixed",
+					"Integer",
+					"->"
+				],
+				[
+					"minSize",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setGauge()": {
+			"Syntax": "**.setGauge**( *label* : Text; *percent* : Real ) : cs.ansi.Tile",
+			"Params": [
+				[
+					"label",
+					"Text",
+					"->"
+				],
+				[
+					"percent",
+					"Real",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Tile",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"children": {
+			"Syntax": "children : Collection"
+		},
+		"rows": {
+			"Syntax": "rows : Collection"
+		},
+		"headers": {
+			"Syntax": "headers : Collection"
+		},
+		"values": {
+			"Syntax": "values : Collection"
+		},
+		"lines": {
+			"Syntax": "lines : Collection"
+		},
+		"minSize": {
+			"Syntax": "minSize : Integer"
+		},
+		"fixed": {
+			"Syntax": "fixed : Integer"
+		},
+		"label": {
+			"Syntax": "label : Text"
+		},
+		"title": {
+			"Syntax": "title : Text"
+		},
+		"weight": {
+			"Syntax": "weight : Real"
+		},
+		"percent": {
+			"Syntax": "percent : Real"
+		},
+		"kind": {
+			"Syntax": "kind : Text"
+		},
+		"boxed": {
+			"Syntax": "boxed : Boolean"
+		},
+		"styleName": {
+			"Syntax": "styleName : Text"
+		}
+	},
+	"TextMetrics": {
+		"fit()": {
+			"Syntax": "**.fit**( *text* : Text; *width* : Integer; *suffix* : Text; *fill* : Text ) : Text",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"suffix",
+					"Text",
+					"->"
+				],
+				[
+					"fill",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"truncate()": {
+			"Syntax": "**.truncate**( *text* : Text; *width* : Integer; *suffix* : Text ) : Text",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"suffix",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"center()": {
+			"Syntax": "**.center**( *text* : Text; *width* : Integer; *fill* : Text ) : Text",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"fill",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"padRight()": {
+			"Syntax": "**.padRight**( *text* : Text; *width* : Integer; *fill* : Text ) : Text",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"fill",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"padLeft()": {
+			"Syntax": "**.padLeft**( *text* : Text; *width* : Integer; *fill* : Text ) : Text",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"fill",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"visibleLength()": {
+			"Syntax": "**.visibleLength**( *text* : Text ) : Integer",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"strip()": {
+			"Syntax": "**.strip**( *text* : Text ) : Text",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"parser": {
+			"Syntax": "parser : cs.ansi.TerminalParser"
+		}
+	},
+	"LogFormatter": {
+		"formatLines()": {
+			"Syntax": "**.formatLines**( *entries* : Collection ) : Collection",
+			"Params": [
+				[
+					"entries",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"format()": {
+			"Syntax": "**.format**( *level* : Text; *message* : Text; *timestamp* : Text; *meta* : Object ) : Text",
+			"Params": [
+				[
+					"level",
+					"Text",
+					"->"
+				],
+				[
+					"message",
+					"Text",
+					"->"
+				],
+				[
+					"timestamp",
+					"Text",
+					"->"
+				],
+				[
+					"meta",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"shouldLog()": {
+			"Syntax": "**.shouldLog**( *level* : Text ) : Boolean",
+			"Params": [
+				[
+					"level",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Boolean",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"getSeverity()": {
+			"Syntax": "**.getSeverity**( *level* : Text ) : Integer",
+			"Params": [
+				[
+					"level",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"formatEntry()": {
+			"Syntax": "**.formatEntry**( *entry* : Object ) : Text",
+			"Params": [
+				[
+					"entry",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"formatBatch()": {
+			"Syntax": "**.formatBatch**( *entries* : Collection ) : Text",
+			"Params": [
+				[
+					"entries",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setLevelStyle()": {
+			"Syntax": "**.setLevelStyle**( *level* : Text; *styleName* : Text ) : cs.ansi.LogFormatter",
+			"Params": [
+				[
+					"level",
+					"Text",
+					"->"
+				],
+				[
+					"styleName",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.LogFormatter",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setMinLevel()": {
+			"Syntax": "**.setMinLevel**( *level* : Text ) : cs.ansi.LogFormatter",
+			"Params": [
+				[
+					"level",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.LogFormatter",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toLogPane()": {
+			"Syntax": "**.toLogPane**( *title* : Text; *entries* : Collection; *width* : Integer; *height* : Integer; *formatter* : cs.ansi.Formatter ) : Text",
+			"Params": [
+				[
+					"title",
+					"Text",
+					"->"
+				],
+				[
+					"entries",
+					"Collection",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"height",
+					"Integer",
+					"->"
+				],
+				[
+					"formatter",
+					"cs.ansi.Formatter",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"normalizeLevel()": {
+			"Syntax": "**.normalizeLevel**( *level* : Text ) : Text",
+			"Params": [
+				[
+					"level",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"defaultTimestamp()": {
+			"Syntax": "**.defaultTimestamp**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setOptions()": {
+			"Syntax": "**.setOptions**( *options* : Object ) : cs.ansi.LogFormatter",
+			"Params": [
+				[
+					"options",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.LogFormatter",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setCapabilities()": {
+			"Syntax": "**.setCapabilities**( *caps* : cs.ansi.TerminalCapabilities ) : cs.ansi.LogFormatter",
+			"Params": [
+				[
+					"caps",
+					"cs.ansi.TerminalCapabilities",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.LogFormatter",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setTheme()": {
+			"Syntax": "**.setTheme**( *theme* : cs.ansi.Theme ) : cs.ansi.LogFormatter",
+			"Params": [
+				[
+					"theme",
+					"cs.ansi.Theme",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.LogFormatter",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"levelStyles": {
+			"Syntax": "levelStyles : Object"
+		},
+		"minSeverity": {
+			"Syntax": "minSeverity : Integer"
+		},
+		"uppercaseLevel": {
+			"Syntax": "uppercaseLevel : Boolean"
+		},
+		"showTimestamp": {
+			"Syntax": "showTimestamp : Boolean"
+		},
+		"showLevel": {
+			"Syntax": "showLevel : Boolean"
+		},
+		"levelSeverity": {
+			"Syntax": "levelSeverity : Object"
+		},
+		"caps": {
+			"Syntax": "caps : cs.ansi.TerminalCapabilities"
+		},
+		"theme": {
+			"Syntax": "theme : cs.ansi.Theme"
+		}
+	},
+	"TerminalCapabilities": {
+		"toObject()": {
+			"Syntax": "**.toObject**() : Object",
+			"Params": [
+				[
+					"",
+					"Object",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"detectFromPTYOutput()": {
+			"Syntax": "**.detectFromPTYOutput**( *text* : Text ) : cs.ansi.TerminalCapabilities",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.TerminalCapabilities",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"detectFromSnapshot()": {
+			"Syntax": "**.detectFromSnapshot**( *snapshot* : Object ) : cs.ansi.TerminalCapabilities",
+			"Params": [
+				[
+					"snapshot",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.TerminalCapabilities",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"adaptStyle()": {
+			"Syntax": "**.adaptStyle**( *style* : Object ) : Object",
+			"Params": [
+				[
+					"style",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Object",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"supportsTrueColor": {
+			"Syntax": "supportsTrueColor : Boolean"
+		},
+		"supportsColor": {
+			"Syntax": "supportsColor : Boolean"
+		},
+		"supports256": {
+			"Syntax": "supports256 : Boolean"
+		},
+		"supportsAnsi": {
+			"Syntax": "supportsAnsi : Boolean"
+		},
+		"level": {
+			"Syntax": "level : Integer"
+		},
+		"colors": {
+			"Syntax": "colors : Integer"
+		},
+		"noColor": {
+			"Syntax": "noColor : Boolean"
+		},
+		"term": {
+			"Syntax": "term : Text"
+		},
+		"colorterm": {
+			"Syntax": "colorterm : Text"
+		},
+		"source": {
+			"Syntax": "source : Text"
+		}
+	},
+	"Theme": {
+		"format()": {
+			"Syntax": "**.format**( *name* : Text; *text* : Text; *caps* : cs.ansi.TerminalCapabilities ) : Text",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"caps",
+					"cs.ansi.TerminalCapabilities",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"applyToBuilder()": {
+			"Syntax": "**.applyToBuilder**( *builder* : cs.ansi.StringBuilder; *name* : Text; *caps* : cs.ansi.TerminalCapabilities ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"builder",
+					"cs.ansi.StringBuilder",
+					"->"
+				],
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"caps",
+					"cs.ansi.TerminalCapabilities",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"listStyles()": {
+			"Syntax": "**.listStyles**() : Collection",
+			"Params": [
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"styleText()": {
+			"Syntax": "**.styleText**( *name* : Text; *text* : Text; *caps* : cs.ansi.TerminalCapabilities ) : Text",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"caps",
+					"cs.ansi.TerminalCapabilities",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"getStyle()": {
+			"Syntax": "**.getStyle**( *name* : Text ) : Object",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Object",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"resolveStyle()": {
+			"Syntax": "**.resolveStyle**( *name* : Text; *caps* : cs.ansi.TerminalCapabilities ) : Object",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"caps",
+					"cs.ansi.TerminalCapabilities",
+					"->"
+				],
+				[
+					"",
+					"Object",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"hasStyle()": {
+			"Syntax": "**.hasStyle**( *name* : Text ) : Boolean",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Boolean",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setStyle()": {
+			"Syntax": "**.setStyle**( *name* : Text; *style* : Object ) : cs.ansi.Theme",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"style",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Theme",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setCapabilities()": {
+			"Syntax": "**.setCapabilities**( *caps* : cs.ansi.TerminalCapabilities ) : cs.ansi.Theme",
+			"Params": [
+				[
+					"caps",
+					"cs.ansi.TerminalCapabilities",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Theme",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"capabilities": {
+			"Syntax": "capabilities : cs.ansi.TerminalCapabilities"
+		},
+		"styles": {
+			"Syntax": "styles : Object"
+		},
+		"name": {
+			"Syntax": "name : Text"
+		}
+	},
+	"Formatter": {
+		"detectCapabilitiesFromPTYOutput()": {
+			"Syntax": "**.detectCapabilitiesFromPTYOutput**( *output* : Text ) : cs.ansi.Formatter",
+			"Params": [
+				[
+					"output",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Formatter",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"box()": {
+			"Syntax": "**.box**( *title* : Text; *lines* : Collection; *width* : Integer; *styleName* : Text ) : Text",
+			"Params": [
+				[
+					"title",
+					"Text",
+					"->"
+				],
+				[
+					"lines",
+					"Collection",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"styleName",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"table()": {
+			"Syntax": "**.table**( *headers* : Collection; *rows* : Collection; *widths* : Collection ) : Text",
+			"Params": [
+				[
+					"headers",
+					"Collection",
+					"->"
+				],
+				[
+					"rows",
+					"Collection",
+					"->"
+				],
+				[
+					"widths",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"logPane()": {
+			"Syntax": "**.logPane**( *title* : Text; *logs* : Collection; *width* : Integer; *height* : Integer ) : Text",
+			"Params": [
+				[
+					"title",
+					"Text",
+					"->"
+				],
+				[
+					"logs",
+					"Collection",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"height",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"sparkline()": {
+			"Syntax": "**.sparkline**( *values* : Collection; *width* : Integer ) : Text",
+			"Params": [
+				[
+					"values",
+					"Collection",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setTheme()": {
+			"Syntax": "**.setTheme**( *theme* : cs.ansi.Theme ) : cs.ansi.Formatter",
+			"Params": [
+				[
+					"theme",
+					"cs.ansi.Theme",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Formatter",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"gauge()": {
+			"Syntax": "**.gauge**( *value* : Real; *width* : Integer; *label* : Text ) : Text",
+			"Params": [
+				[
+					"value",
+					"Real",
+					"->"
+				],
+				[
+					"width",
+					"Integer",
+					"->"
+				],
+				[
+					"label",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"setCapabilities()": {
+			"Syntax": "**.setCapabilities**( *caps* : cs.ansi.TerminalCapabilities ) : cs.ansi.Formatter",
+			"Params": [
+				[
+					"caps",
+					"cs.ansi.TerminalCapabilities",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.Formatter",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"caps": {
+			"Syntax": "caps : cs.ansi.TerminalCapabilities"
+		},
+		"metrics": {
+			"Syntax": "metrics : cs.ansi.TextMetrics"
+		},
+		"theme": {
+			"Syntax": "theme : cs.ansi.Theme"
+		}
+	},
+	"StringBuilder": {
+		"applyStyle()": {
+			"Syntax": "**.applyStyle**( *style* : Object ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"style",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"bgHexText()": {
+			"Syntax": "**.bgHexText**( *hex* : Text; *text* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"hex",
+					"Text",
+					"->"
+				],
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fgHexText()": {
+			"Syntax": "**.fgHexText**( *hex* : Text; *text* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"hex",
+					"Text",
+					"->"
+				],
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"bgRGBText()": {
+			"Syntax": "**.bgRGBText**( *r* : Integer; *g* : Integer; *b* : Integer; *text* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"r",
+					"Integer",
+					"->"
+				],
+				[
+					"g",
+					"Integer",
+					"->"
+				],
+				[
+					"b",
+					"Integer",
+					"->"
+				],
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fgRGBText()": {
+			"Syntax": "**.fgRGBText**( *r* : Integer; *g* : Integer; *b* : Integer; *text* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"r",
+					"Integer",
+					"->"
+				],
+				[
+					"g",
+					"Integer",
+					"->"
+				],
+				[
+					"b",
+					"Integer",
+					"->"
+				],
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toText()": {
+			"Syntax": "**.toText**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fgText()": {
+			"Syntax": "**.fgText**( *name* : Text; *text* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"wrap()": {
+			"Syntax": "**.wrap**( *text* : Text; *codes* : Collection ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"codes",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fgRGB()": {
+			"Syntax": "**.fgRGB**( *r* : Integer; *g* : Integer; *b* : Integer ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"r",
+					"Integer",
+					"->"
+				],
+				[
+					"g",
+					"Integer",
+					"->"
+				],
+				[
+					"b",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"bgIndex()": {
+			"Syntax": "**.bgIndex**( *index* : Integer ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"index",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"styleText()": {
+			"Syntax": "**.styleText**( *text* : Text; *style* : Object ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"style",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fgIndex()": {
+			"Syntax": "**.fgIndex**( *index* : Integer ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"index",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"bgNamed()": {
+			"Syntax": "**.bgNamed**( *name* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"noHidden()": {
+			"Syntax": "**.noHidden**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"noStrike()": {
+			"Syntax": "**.noStrike**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"noInverse()": {
+			"Syntax": "**.noInverse**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"noUnderline()": {
+			"Syntax": "**.noUnderline**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"noBlink()": {
+			"Syntax": "**.noBlink**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"bgHex()": {
+			"Syntax": "**.bgHex**( *hex* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"hex",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fgNamed()": {
+			"Syntax": "**.fgNamed**( *name* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"noBoldDim()": {
+			"Syntax": "**.noBoldDim**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"hidden()": {
+			"Syntax": "**.hidden**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"inverse()": {
+			"Syntax": "**.inverse**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"bgRGB()": {
+			"Syntax": "**.bgRGB**( *r* : Integer; *g* : Integer; *b* : Integer ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"r",
+					"Integer",
+					"->"
+				],
+				[
+					"g",
+					"Integer",
+					"->"
+				],
+				[
+					"b",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"strike()": {
+			"Syntax": "**.strike**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"build()": {
+			"Syntax": "**.build**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"blink()": {
+			"Syntax": "**.blink**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"bgText()": {
+			"Syntax": "**.bgText**( *name* : Text; *text* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"bold()": {
+			"Syntax": "**.bold**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"underline()": {
+			"Syntax": "**.underline**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fgHex()": {
+			"Syntax": "**.fgHex**( *hex* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"hex",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"reset()": {
+			"Syntax": "**.reset**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"noItalic()": {
+			"Syntax": "**.noItalic**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"raw()": {
+			"Syntax": "**.raw**( *sequence* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"sequence",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"sgr()": {
+			"Syntax": "**.sgr**( *codes* : Collection ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"codes",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"italic()": {
+			"Syntax": "**.italic**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"append()": {
+			"Syntax": "**.append**( *text* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"dim()": {
+			"Syntax": "**.dim**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"clear()": {
+			"Syntax": "**.clear**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"newline()": {
+			"Syntax": "**.newline**() : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"line()": {
+			"Syntax": "**.line**( *text* : Text ) : cs.ansi.StringBuilder",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.ansi.StringBuilder",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"esc": {
+			"Syntax": "esc : Text"
+		},
+		"parts": {
+			"Syntax": "parts : Collection"
+		}
+	},
+	"FrameBuffer": {
+		"diff()": {
+			"Syntax": "**.diff**( *lines* : Collection ) : Collection",
+			"Params": [
+				[
+					"lines",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"patch()": {
+			"Syntax": "**.patch**( *lines* : Collection ) : Text",
+			"Params": [
+				[
+					"lines",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"full()": {
+			"Syntax": "**.full**( *lines* : Collection ) : Text",
+			"Params": [
+				[
+					"lines",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"apply()": {
+			"Syntax": "**.apply**( *lines* : Collection )",
+			"Params": [
+				[
+					"lines",
+					"Collection",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"reset()": {
+			"Syntax": "**.reset**()",
+			"Params": [],
+			"Summary": ""
+		},
+		"esc": {
+			"Syntax": "esc : Text"
+		},
+		"previous": {
+			"Syntax": "previous : Collection"
+		}
+	},
+	"TerminalParser": {
+		"toHTML()": {
+			"Syntax": "**.toHTML**( *text* : Text ) : Text",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"strip()": {
+			"Syntax": "**.strip**( *text* : Text ) : Text",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"parse()": {
+			"Syntax": "**.parse**( *text* : Text ) : Collection",
+			"Params": [
+				[
+					"text",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		}
+	}
+}

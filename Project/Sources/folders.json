@@ -1,0 +1,36 @@
+{
+	"(Default Classes)": {},
+	"(Default Folder)": {
+		"groups": [
+			"(Default Classes)",
+			"(Default Forms)",
+			"(Default Project Methods)",
+			"(Default Tables)"
+		]
+	},
+	"(Default Forms)": {},
+	"(Default Project Methods)": {},
+	"(Default Tables)": {},
+	"Formatter": {
+		"classes": [
+			"Formatter",
+			"LogFormatter",
+			"Tile"
+		]
+	},
+	"tests": {
+		"methods": [
+			"test_ANSIBuilder",
+			"test_ANSIFormatter",
+			"test_ANSILayout",
+			"test_ANSILogFormatter",
+			"test_ANSIParser",
+			"test_ANSIToolkit"
+		]
+	},
+	"trash": {
+		"groups": [
+			"(Default Folder)"
+		]
+	}
+}
